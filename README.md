@@ -113,15 +113,9 @@ Every route is verified against its published specification before it ever reach
 
 ## ◈ &nbsp;Architecture
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'background':'#0d1117','primaryColor':'#0d1117','primaryTextColor':'#00ff9c','primaryBorderColor':'#00ff9c','lineColor':'#00d4ff','fontFamily':'monospace'}}}%%
-flowchart LR
-    U(["👤 Viewers<br/>Web · Android"]) --> E{{"🛡️ Edge<br/>TLS"}}
-    E --> V["🌌 AgathaVerse<br/>Engine"]
-    V <--> C[("⚡ Cache")]
-    V <--> D[("🗄️ Storage")]
-    V --> P["🛰️ Providers"]
-```
+<div align="center">
+  <img src="assets/architecture.svg" width="100%" alt="Viewers → Edge → AgathaVerse Engine ⇄ Cache · Storage · Providers"/>
+</div>
 
 <p align="center"><sub>Clean architecture · modular monolith · one binary, four realms</sub></p>
 
