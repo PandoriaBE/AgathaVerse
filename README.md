@@ -207,7 +207,7 @@ Every route is verified against its published specification before it ever reach
 <tr>
 <td>
 
-🔒 &nbsp;**The source code is proprietary and not available in this repository.**
+⚙️ &nbsp;**Engine core** is source-available at **[AgathaVerse-Engine](https://github.com/mrifkalagatha/AgathaVerse-Engine)** — media source adapters remain private.
 
 👀 &nbsp;Want to see it in action? Visit **[pandoria.web.id](https://pandoria.web.id)**.
 
