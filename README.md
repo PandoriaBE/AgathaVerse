@@ -25,7 +25,7 @@
 <br/>
 
 > [!NOTE]
-> **AgathaVerse** is the backend universe that powers **[Pandoria](https://pandoria.web.id)** —
+> **AgathaVerse** is the backend universe that powers **[Pandoria](https://pandoria.web.id)** & **[KAZE](https://agstudio.web.id/kaze/)** —
 > a single, fast, mobile-first home for anime, film, drama, and novels, built for Indonesian audiences.
 > This repository is a public showcase. The engine source code is private.
 
