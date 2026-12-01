@@ -10,6 +10,8 @@
 &nbsp;
 <img src="https://img.shields.io/website?url=https%3A%2F%2Fpandoria.web.id&style=for-the-badge&label=STATUS&labelColor=0d1117&up_color=00ff9c&down_color=ff2e88&up_message=ONLINE&down_message=OFFLINE" alt="Status"/>
 &nbsp;
+<a href="https://agstudio.web.id/kaze/"><img src="https://img.shields.io/badge/📱%20KAZE%20APP-download-ff6b5b?style=for-the-badge&labelColor=0d1117" alt="KAZE app"/></a>
+&nbsp;
 <img src="https://img.shields.io/badge/SOURCE-PRIVATE-ff2e88?style=for-the-badge&labelColor=0d1117" alt="Source: private"/>
 
 <br/>
@@ -28,6 +30,64 @@
 > This repository is a public showcase. The engine source code is private.
 
 <br/>
+
+## ◈ &nbsp;Meet KAZE — the App
+
+<div align="center">
+
+<a href="https://agstudio.web.id/kaze/"><img src="assets/kaze-icon.png" width="84" alt="KAZE"/></a>
+
+### Semua cerita. *Satu KAZE.*
+
+<sub>The official client of the AgathaVerse — watch anime, film & K-Drama, and read novels in one app.</sub>
+
+<br/><br/>
+
+<a href="https://agstudio.web.id/kaze/">
+  <img src="assets/kaze-preview.gif" width="88%" alt="KAZE app preview — Anime, Film and Novel reader"/>
+</a>
+
+<br/><br/>
+
+<a href="https://agstudio.web.id/kaze/"><img src="https://img.shields.io/badge/⬇%20DOWNLOAD%20APK-Android%207.0%2B-ff6b5b?style=for-the-badge&logo=android&logoColor=white&labelColor=0d1117" alt="Download KAZE for Android"/></a>
+&nbsp;
+<a href="https://agstudio.web.id/kaze/app/"><img src="https://img.shields.io/badge/▶%20OPEN%20WEB%20APP-iOS%20·%20Web-ff6b5b?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0d1117" alt="Open KAZE web app"/></a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/version-1.0.6-ff6b5b?style=flat-square&labelColor=0d1117" alt="v1.0.6"/>
+<img src="https://img.shields.io/badge/platform-Android%20·%20iOS%20PWA%20·%20Web-ff6b5b?style=flat-square&labelColor=0d1117" alt="platforms"/>
+<img src="https://img.shields.io/badge/built%20with-Flutter-02569B?style=flat-square&logo=flutter&labelColor=0d1117" alt="Flutter"/>
+
+</div>
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+**▶ Smart Player**
+
+HLS streaming, quality & server switch, skip intro/outro, Picture-in-Picture
+
+</td>
+<td width="33%" valign="top" align="center">
+
+**📖 Novel Reader**
+
+Clean chapters, EN ⇄ ID translation, adjustable text size
+
+</td>
+<td width="33%" valign="top" align="center">
+
+**💾 Pick Up Anywhere**
+
+History, bookmarks, and progress synced to your account
+
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## ◈ &nbsp;The Four Realms
 
