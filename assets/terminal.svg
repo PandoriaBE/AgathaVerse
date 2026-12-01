@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img" aria-label="AgathaVerse boot sequence">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',monospace; font-size: 16px; }
+      .p { fill: #00ff9c; } .w { fill: #e6edf3; } .d { fill: #6e7681; } .ok { fill: #00ff9c; font-weight: 700; } .c { fill: #00d4ff; } .v { fill: #b26bff; }
+      .line { animation: show .01s linear both; }
+      .mask { transform: translateX(820px); animation: wipe .9s steps(36) both; }
+      @keyframes show { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes wipe { from { transform: translateX(0);} to { transform: translateX(820px);} }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect width="900" height="400" rx="14" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="899" height="399" rx="14" fill="none" stroke="#30363d"/>
+  <path d="M0 14a14 14 0 0 1 14-14h872a14 14 0 0 1 14 14v26H0z" fill="#161b22"/>
+  <circle cx="24" cy="20" r="6" fill="#ff5f56"/><circle cx="44" cy="20" r="6" fill="#ffbd2e"/><circle cx="64" cy="20" r="6" fill="#27c93f"/>
+  <text x="450" y="25" class="mono d" text-anchor="middle" style="font-size:13px">agatha@verse: ~</text>
+
+  <g class="mono">
+    <!-- each line: text + black mask that wipes right (typewriter) -->
+    <g class="line" style="animation-delay:0.3s"><text x="28" y="78"><tspan class="p">agatha@verse</tspan><tspan class="w">:~$ </tspan><tspan class="w">./agathaverse --boot</tspan></text><rect class="mask" x="20" y="60" width="840" height="26" fill="#0d1117" style="animation-delay:0.3s"/></g>
+    <g class="line" style="animation-delay:1.4s"><text x="28" y="114"><tspan class="d">[</tspan><tspan class="ok"> OK </tspan><tspan class="d">]</tspan><tspan class="w"> universe kernel </tspan><tspan class="d">............... </tspan><tspan class="c">loaded</tspan></text><rect class="mask" x="20" y="96" width="840" height="26" fill="#0d1117" style="animation-delay:1.4s"/></g>
+    <g class="line" style="animation-delay:2.3s"><text x="28" y="144"><tspan class="d">[</tspan><tspan class="ok"> OK </tspan><tspan class="d">]</tspan><tspan class="w"> anime realm </tspan><tspan class="d">................... </tspan><tspan class="c">online</tspan></text><rect class="mask" x="20" y="126" width="840" height="26" fill="#0d1117" style="animation-delay:2.3s"/></g>
+    <g class="line" style="animation-delay:3.2s"><text x="28" y="174"><tspan class="d">[</tspan><tspan class="ok"> OK </tspan><tspan class="d">]</tspan><tspan class="w"> film &amp; drama realm </tspan><tspan class="d">............ </tspan><tspan class="c">online</tspan></text><rect class="mask" x="20" y="156" width="840" height="26" fill="#0d1117" style="animation-delay:3.2s"/></g>
+    <g class="line" style="animation-delay:4.1s"><text x="28" y="204"><tspan class="d">[</tspan><tspan class="ok"> OK </tspan><tspan class="d">]</tspan><tspan class="w"> novel realm </tspan><tspan class="d">................... </tspan><tspan class="c">online</tspan></text><rect class="mask" x="20" y="186" width="840" height="26" fill="#0d1117" style="animation-delay:4.1s"/></g>
+    <g class="line" style="animation-delay:5.0s"><text x="28" y="234"><tspan class="d">[</tspan><tspan class="ok"> OK </tspan><tspan class="d">]</tspan><tspan class="w"> cache lattice </tspan><tspan class="d">................. </tspan><tspan class="c">warmed</tspan></text><rect class="mask" x="20" y="216" width="840" height="26" fill="#0d1117" style="animation-delay:5.0s"/></g>
+    <g class="line" style="animation-delay:5.9s"><text x="28" y="264"><tspan class="d">[</tspan><tspan class="ok"> OK </tspan><tspan class="d">]</tspan><tspan class="w"> subtitle forge </tspan><tspan class="d">................ </tspan><tspan class="c">ready</tspan><tspan class="d"> (id-ID)</tspan></text><rect class="mask" x="20" y="246" width="840" height="26" fill="#0d1117" style="animation-delay:5.9s"/></g>
+    <g class="line" style="animation-delay:6.8s"><text x="28" y="300"><tspan class="v">»</tspan><tspan class="w"> universe stable. </tspan><tspan class="p">Pandoria</tspan><tspan class="w"> is live </tspan><tspan class="v">→</tspan><tspan class="c"> pandoria.web.id</tspan></text><rect class="mask" x="20" y="282" width="840" height="26" fill="#0d1117" style="animation-delay:6.8s"/></g>
+    <g class="line" style="animation-delay:7.9s"><text x="28" y="340"><tspan class="p">agatha@verse</tspan><tspan class="w">:~$ </tspan><tspan class="p cursor">█</tspan></text></g>
+  </g>
+</svg>

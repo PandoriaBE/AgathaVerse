@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Four realms: Anime, Film, Drama, Novel">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono','Fira Code','SFMono-Regular',Consolas,'Liberation Mono',monospace; }
+      .name { font-size: 22px; font-weight: 800; letter-spacing: 3px; }
+      .desc { font-size: 13px; fill: #8b949e; }
+      .idx { font-size: 12px; fill: #6e7681; letter-spacing: 2px; }
+      .card { fill: #0d1117; stroke-width: 1.5; animation: glow 4s ease-in-out infinite; }
+      @keyframes glow { 0%,100% { stroke-opacity: .25; } 50% { stroke-opacity: 1; } }
+      .spin { animation: spin 12s linear infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .bob { animation: bob 3s ease-in-out infinite; }
+      @keyframes bob { 0%,100% { transform: translateY(0);} 50% { transform: translateY(-5px);} }
+      .flow { stroke-dasharray: 6 8; animation: flow 1.2s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -14; } }
+    </style>
+  </defs>
+
+  <!-- connecting data bus -->
+  <path class="flow" d="M150 228H1050" stroke="#00ff9c" stroke-opacity=".35" stroke-width="2" fill="none"/>
+
+  <!-- ANIME -->
+  <g transform="translate(20 10)">
+    <rect class="card" width="270" height="200" rx="14" stroke="#00ff9c" style="animation-delay:0s"/>
+    <g class="bob" transform="translate(0 0)" style="animation-delay:0s">
+      <g transform="translate(135 70)">
+        <circle r="30" fill="none" stroke="#00ff9c" stroke-width="2"/>
+        <path class="spin" d="M0-30 L8-8 L30 0 L8 8 L0 30 L-8 8 L-30 0 L-8-8Z" fill="#00ff9c" fill-opacity=".85"/>
+      </g>
+    </g>
+    <text x="135" y="140" class="mono name" fill="#00ff9c" text-anchor="middle">ANIME</text>
+    <text x="135" y="164" class="mono desc" text-anchor="middle">series · movies · episodes</text>
+    <text x="20" y="30" class="mono idx">01</text>
+  </g>
+
+  <!-- FILM -->
+  <g transform="translate(320 10)">
+    <rect class="card" width="270" height="200" rx="14" stroke="#00d4ff" style="animation-delay:1s"/>
+    <g class="bob" style="animation-delay:.75s">
+      <g transform="translate(135 70)">
+        <circle r="30" fill="none" stroke="#00d4ff" stroke-width="2"/>
+        <g class="spin">
+          <circle r="7" fill="#00d4ff"/>
+          <circle cx="0" cy="-17" r="5" fill="#00d4ff" fill-opacity=".7"/>
+          <circle cx="0" cy="17" r="5" fill="#00d4ff" fill-opacity=".7"/>
+          <circle cx="-17" cy="0" r="5" fill="#00d4ff" fill-opacity=".7"/>
+          <circle cx="17" cy="0" r="5" fill="#00d4ff" fill-opacity=".7"/>
+        </g>
+      </g>
+    </g>
+    <text x="135" y="140" class="mono name" fill="#00d4ff" text-anchor="middle">FILM</text>
+    <text x="135" y="164" class="mono desc" text-anchor="middle">live-action cinema</text>
+    <text x="20" y="30" class="mono idx">02</text>
+  </g>
+
+  <!-- DRAMA -->
+  <g transform="translate(620 10)">
+    <rect class="card" width="270" height="200" rx="14" stroke="#b26bff" style="animation-delay:2s"/>
+    <g class="bob" style="animation-delay:1.5s">
+      <g transform="translate(135 70)">
+        <circle r="30" fill="none" stroke="#b26bff" stroke-width="2"/>
+        <rect x="-18" y="-13" width="36" height="24" rx="4" fill="none" stroke="#b26bff" stroke-width="2.5"/>
+        <path d="M-4 -6 L7 -1 L-4 4Z" fill="#b26bff"/>
+        <path d="M-9 17 H9" stroke="#b26bff" stroke-width="2.5"/>
+      </g>
+    </g>
+    <text x="135" y="140" class="mono name" fill="#b26bff" text-anchor="middle">DRAMA</text>
+    <text x="135" y="164" class="mono desc" text-anchor="middle">k-drama · tv series</text>
+    <text x="20" y="30" class="mono idx">03</text>
+  </g>
+
+  <!-- NOVEL -->
+  <g transform="translate(920 10)">
+    <rect class="card" width="260" height="200" rx="14" stroke="#ff2e88" style="animation-delay:3s"/>
+    <g class="bob" style="animation-delay:2.25s">
+      <g transform="translate(130 70)">
+        <circle r="30" fill="none" stroke="#ff2e88" stroke-width="2"/>
+        <path d="M0 -10 C-6 -15 -14 -15 -18 -13 V13 C-14 11 -6 11 0 16 C6 11 14 11 18 13 V-13 C14 -15 6 -15 0 -10Z M0 -10 V16" fill="none" stroke="#ff2e88" stroke-width="2.2" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <text x="130" y="140" class="mono name" fill="#ff2e88" text-anchor="middle">NOVEL</text>
+    <text x="130" y="164" class="mono desc" text-anchor="middle">light novel · manhwa</text>
+    <text x="20" y="30" class="mono idx">04</text>
+  </g>
+</svg>
